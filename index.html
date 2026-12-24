@@ -1,23 +1,163 @@
 <!DOCTYPE html>
 <html lang="uk">
-<head>
-    <meta charset="UTF-8">
-    <title>Каталог товарів</title>
-    <style>
-        .catalog { display: flex; flex-wrap: wrap; gap: 20px; }
-        .card { border: 1px solid #ccc; padding: 15px; width: 200px; }
-        .card img { max-width: 100%; height: auto; }
-    </style>
+<head><meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Каталог</title>
+<style>
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  body {
+    font-family: sans-serif;
+    background-color: #121212;
+    color: #ffffff;
+    padding: 16px;
+  }
+  .search-container {
+    margin-bottom: 20px;
+  }
+  .search-input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #333;
+    background: #1e1e1e;
+    color: #fff;
+    outline: none;
+  }
+  .catalog-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+  }
+  .product-card {
+    background: #1e1e1e;
+    border-radius: 12px;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid #2a2a2a;
+    display: flex;
+    flex-direction: column;
+  }
+  .badge {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: #e50914;
+    color: #fff;
+    font-size: 10px;
+    font-weight: bold;
+    padding: 4px 8px;
+    border-radius: 4px;
+    text-transform: uppercase;
+  }
+  .image-box {
+    width: 100%;
+    padding-top: 100%;
+    position: relative;
+    background: #2a2a2a;
+  }
+  .image-box img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+  .product-info {
+    padding: 12px;
+    flex-grow: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+  .product-title {
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 8px;
+    color: #e0e0e0;
+  }
+  .price-row {
+    display: flex;
+    align-items: baseline;
+    gap: 8px;
+  }
+  .price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #ff3b30;
+  }
+  .old-price {
+    font-size: 12px;
+    color: #757575;
+    text-decoration: line-through;
+  }
+</style>
 </head>
 <body>
-    <h1>Асортимент</h1>
-    <div class="catalog">
-        <div class="card">
-            <img src="https://via.placeholder.com/200" alt="Товар">
-            <h3>Робочі штани</h3>
-            <p>Міцна тканина, розмір L</p>
-            <p><strong>Ціна: 1250 грн</strong></p>
-        </div>
+
+<div class="search-container">
+  <input type="text" class="search-input" placeholder="Пошук товарів...">
+</div>
+
+<div class="catalog-grid">
+  
+  <div class="product-card">
+    <span class="badge">Вигідна ціна</span>
+    <div class="image-box">
+      <img src="https://images.unsplash.com/photo-1542272604-7804c6eef3d3?w=500&auto=format&fit=crop&q=60" alt="Товар">
     </div>
+    <div class="product-info">
+      <div class="product-title">Робоча куртка Engelbert Strauss</div>
+      <div class="price-row">
+        <span class="price">2 200 грн</span>
+        <span class="old-price">2 850 грн</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <span class="badge" style="background: #007aff;">Новинка</span>
+    <div class="image-box">
+      <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=500&auto=format&fit=crop&q=60" alt="Товар">
+    </div>
+    <div class="product-info">
+      <div class="product-title">Робочі штани Mascot з наколінниками</div>
+      <div class="price-row">
+        <span class="price">3 100 грн</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <div class="image-box">
+      <img src="https://images.unsplash.com/photo-1562183241-b937e95585b6?w=500&auto=format&fit=crop&q=60" alt="Товар">
+    </div>
+    <div class="product-info">
+      <div class="product-title">Світшот Snickers Workwear</div>
+      <div class="price-row">
+        <span class="price">1 450 грн</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="product-card">
+    <span class="badge" style="background: #34c759;">В наявності</span>
+    <div class="image-box">
+      <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?w=500&auto=format&fit=crop&q=60" alt="Товар">
+    </div>
+    <div class="product-info">
+      <div class="product-title">Захисні черевики з підноском</div>
+      <div class="price-row">
+        <span class="price">2 600 грн</span>
+      </div>
+    </div>
+  </div>
+
+</div>
+
 </body>
 </html>

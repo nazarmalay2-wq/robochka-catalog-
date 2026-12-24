@@ -2,18 +2,22 @@
 <html lang="uk">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Каталог товарів</title>
+    <style>
+        .catalog { display: flex; flex-wrap: wrap; gap: 20px; }
+        .card { border: 1px solid #ccc; padding: 15px; width: 200px; }
+        .card img { max-width: 100%; height: auto; }
+    </style>
 </head>
 <body>
-    <header>
-        <h1>Асортимент</h1>
-    </header>
-    <main>
-        <div>
-    <h3>Назва<h3>Назва товару</h3>
-    <p>Опис характеристик</p>
-</div>
-    </main>
+    <h1>Асортимент</h1>
+    <div class="catalog">
+        <div class="card">
+            <img src="https://via.placeholder.com/200" alt="Товар">
+            <h3>Робочі штани</h3>
+            <p>Міцна тканина, розмір L</p>
+            <p><strong>Ціна: 1250 грн</strong></p>
+        </div>
+    </div>
 </body>
 </html>
